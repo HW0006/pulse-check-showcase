@@ -1,71 +1,31 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Pulse Check explainer</title>
-<meta name="claude:search" content="Illustrated explainer page with one-minute videos about Pulse Check (把脈), a small nurse for Linux computers that alarms only when a problem lasts. English and Traditional Chinese, switchable. Minimal European-style drawings of a nurse in a white cape jumpsuit and a laptop patient by a French window; her cape turns red when the alarm rings.">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Pulse Check 把脈</title>
+<meta name="description" content="Pulse Check: a small nurse for your Linux computer. Her cape is the alarm. A 3D film and comic by Heidi Wang.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Pulse Check 把脈"><meta property="og:description" content="A small nurse for your Linux computer. Her cape is the alarm."><meta property="og:image" content="https://hw0006.github.io/pulse-check-showcase/film-3d.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=EB+Garamond&family=Noto+Serif+TC:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light}*{box-sizing:border-box;min-width:0}a{color:#7d2231}
-body{margin:0;background:#cfcac2;color:#24272c;font:400 19px/1.6 "EB Garamond","Noto Serif TC",Georgia,serif;overflow-x:clip}
-h1,h2{font-family:"Cormorant Garamond","Noto Serif TC",Georgia,serif;font-weight:500;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,50px)}p{margin:12px 0 0;max-width:60ch}
-.w{max-width:1160px;margin:auto;padding-inline:20px}img,video{display:block;width:100%;height:auto}
-body[data-l=en] .zh,body[data-l=zh] .en{display:none}:focus-visible{outline:2px solid #7d2231;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body data-l="en">
-<style>
-header .w{padding-block:28px 48px}.top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:24px}
-h1{font-size:clamp(46px,8vw,84px)}.top p{font-size:21px;margin-top:8px;color:#3f4348}
-.lang{display:flex;gap:24px}.lang button{font:inherit;color:#474b51;background:none;border:0;border-bottom:1px solid transparent;min-height:44px;padding:0;cursor:pointer}.lang [aria-pressed=true]{color:#24272c;border-color:#7d2231}
-</style>
-<header><div class="w"><div class="top"><div><h1><span class="en">Pulse Check</span><span class="zh">把脈 Pulse Check</span></h1><p><span class="en">A small nurse for your Linux computer. It rings when a problem stays, not at every blip.</span><span class="zh">Linux 電腦的小護理師。問題一直都在才響，不會每次小波動都響。</span></p></div>
-<div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">English</button><button id="zh" aria-pressed="false" lang="zh-Hant">中文</button></div></div>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#f6f0ea;color:#24272c;font:400 19px/1.65 "EB Garamond","Noto Serif TC",Georgia,serif;overflow-x:clip}
+main{max-width:1100px;margin:auto;padding:36px 20px 64px}h1,h2,.sub{font-family:"Cormorant Garamond","Noto Serif TC",Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(46px,8vw,92px)}h2{font-size:32px;color:#7d2231}.sub{font-size:clamp(22px,3vw,32px);line-height:1.3;color:#7d2231;font-style:italic;margin:6px 0 28px}[lang=zh-Hant] .sub{font-style:normal}
+nav{display:flex;gap:24px;justify-content:flex-end}button{font:inherit;color:#5a504a;background:none;border:0;border-bottom:1px solid transparent;min-height:44px;padding:0;cursor:pointer}button[aria-pressed=true]{color:#24272c;border-color:#7d2231}
+video,img{display:block;width:100%;height:auto}.comic{margin-top:56px}.words{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px}.words p{margin:10px 0 0}a{color:#7d2231}footer{margin-top:56px;font-size:16px;color:#5a504a}
+:focus-visible{outline:2px solid #7d2231;outline-offset:3px}body[data-l=en] .zh,body[data-l=zh] .en{display:none}@media(max-width:700px){.words{grid-template-columns:1fr}main{padding-top:16px}}
+</style></head><body data-l="en"><main>
+<nav aria-label="Language"><button id="en" aria-pressed="true">English</button><button id="zh" aria-pressed="false" lang="zh-Hant">中文</button></nav>
+<h1><span class="en">Pulse Check</span><span class="zh">把脈 Pulse Check</span></h1>
+<p class="sub"><span class="en">A small nurse for your Linux computer. Her cape is the alarm.</span><span class="zh">Linux 電腦的小護理師，披風就是她的警報。</span></p>
 <video controls playsinline preload="metadata" poster="film-3d.jpg" src="film-3d.mp4" width="1280" height="720" aria-label="One-minute 3D film about Pulse Check, with English captions"></video>
-<p style="font-size:16px"><span class="en">The night with many bells is a made-up example, not a real-world test.</span><span class="zh">影片是英文字幕，中文字幕的手繪版在下面。很多鈴的那個晚上是編出來的例子，不是真實測試。</span></p></div></header>
-<style>
-.band{background:#f4f1ec;padding-block:96px}.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}.duo.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.duo.flip>:first-child{order:2}
-.stack2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}figure{margin:0}figcaption{margin-top:10px;font-size:16px}
-@media(max-width:760px){.duo,.duo.flip,.stack2{grid-template-columns:minmax(0,1fr);gap:22px}.duo.flip>:first-child{order:0}.band{padding-block:56px}}
-</style>
-<section class="band"><div class="w duo"><div>
-<h2><span class="en">It takes a computer's vital signs</span><span class="zh">它替電腦量生命徵象</span></h2>
-<p class="en">A nurse checks your pulse, breathing and temperature. Pulse Check does the same rounds for a computer: how busy it is, how much memory and disk it is using, and how hot it runs.</p>
-<p class="zh">護理師會量你的脈搏、呼吸和體溫。「把脈」對電腦做一樣的巡房：有多忙、用了多少記憶體和硬碟、有多熱。</p></div>
-<img data-k="signs" width="1280" height="720" alt=""></div></section>
-<section class="band" style="background:#cfcac2"><div class="w">
-<h2><span class="en">A sneeze is not a fever</span><span class="zh">打噴嚏不等於發燒</span></h2>
-<p class="en">Computers jump all the time, and most jumps pass. Pulse Check waits a moment to see if the problem stays before it rings. Watch the nurse's cape: it flutters for a sneeze, and turns red and stays up for a fever.</p>
-<p class="zh">電腦常常會突然跳一下，大多很快就過去。「把脈」會先等一下，看問題有沒有留下來，再決定要不要響。看看護理師的披風：打噴嚏時飄一下，發燒時變紅而且一直揚起。</p>
-<div class="stack2"><figure><img data-k="sneeze" width="1280" height="720" alt=""><figcaption><span class="en">It goes up and comes back down. No alarm.</span><span class="zh">上去又下來，不用響。</span></figcaption></figure>
-<figure><img data-k="fever" width="1280" height="720" alt=""><figcaption><span class="en">It goes up and stays up. The bell rings.</span><span class="zh">上去就不下來，鈴聲響起。</span></figcaption></figure></div></div></section>
-<section class="band"><div class="w duo flip"><div>
-<h2><span class="en">It admits what it can't see</span><span class="zh">看不到就說看不到</span></h2>
-<p class="en">If a sensor falls off a patient, the screen must not say "fine". When Pulse Check has no reading, it says so.</p>
-<p class="zh">感測器從病人身上掉了，螢幕不能顯示「正常」。「把脈」沒有讀數時，會直接說沒有。</p></div>
-<img data-k="none" width="1280" height="720" alt=""></div></section>
-<section class="band" style="background:#bfb4ab"><div class="w duo"><div>
-<h2><span class="en">Fewer bells, and the real one still rings</span><span class="zh">鈴聲變少，真正的問題還是會響</span></h2>
-<p class="en">In a made-up night, a simple alarm rang for every short jump. Pulse Check rang once, for the real problem.</p>
-<p class="zh">在一個編出來的晚上，普通警報每次小跳動都響。「把脈」只響一次，就是真正的問題。</p></div>
-<img data-k="bells" width="1280" height="720" alt=""></div></section>
-<section class="band" style="background:#cfcac2"><div class="w"><h2><span class="en">The drawn version</span><span class="zh">手繪版影片</span></h2><div style="margin-top:28px"><video class="en" controls playsinline preload="none" poster="en-hero.jpg" src="en.mp4" width="1920" height="1080" aria-label="One-minute explainer cartoon with captions"></video>
-<video class="zh" controls playsinline preload="none" poster="zh-hero.jpg" src="zh.mp4" width="1920" height="1080" aria-label="一分鐘解說動畫，有字幕"></video></div></div></section>
-<section class="band"><div class="w"><h2><span class="en">The whole story in one picture</span><span class="zh">一張圖看完整個故事</span></h2>
-<img class="en" style="margin-top:28px" src="comic-en.png" width="1354" height="1444" loading="lazy" alt="Six-panel comic: a nurse in a white cape jumpsuit looks after a computer. Her cape flutters for a short jump and turns red when a problem stays.">
-<img class="zh" style="margin-top:28px" src="comic-zh.png" width="2000" height="2112" loading="lazy" alt="六格漫畫：穿白色披風連身褲的護理師照顧電腦。短暫跳動時披風飄一下，問題持續時披風變紅。"></div></section>
-<style>.end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.end h2{font-size:34px}footer{padding-block:0 64px;color:#474b51;font-size:16px}footer p{max-width:none}@media(max-width:760px){.end{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="band" style="background:#cfcac2"><div class="w end">
-<div><h2><span class="en">What it can't do yet</span><span class="zh">目前的限制</span></h2>
-<p class="en">Waiting means a real alarm comes a little later. The alarm levels are starting guesses and have not been tested in real use. It watches computers, not patients.</p>
-<p class="zh">因為會先等，真正的警報會晚一點響。警報門檻是初步估計，還沒經過真實使用的測試。它看的是電腦，不是病人。</p></div>
-<div><h2><span class="en">Where it goes next</span><span class="zh">下一步</span></h2>
-<p class="en">Heidi trained as a nurse, and the idea comes from the hospital: people stop hearing alarms that ring too often. Next, she will run it on her own Linux machine and tune when it should speak up. <a href="https://github.com/HW0006/pulse-check-showcase/discussions">Say hello on GitHub Discussions.</a></p>
-<p class="zh">Heidi 是護理系畢業，這個想法來自醫院：警報太常響，大家就聽不見了。下一步，她會在自己的 Linux 上執行，調整它什麼時候該出聲。<a href="https://github.com/HW0006/pulse-check-showcase/discussions">歡迎到 GitHub Discussions 打招呼。</a></p></div></div></section>
-<footer><div class="w"><p class="en">Built by Heidi Wang with help from Claude (Anthropic) · December 30, 2026 · MIT License. Uses the Linux kernel's pressure readings, added by Johannes Weiner. Thank you to Muse and Gemini for their help with the 3D comic. Lettering: Cormorant Garamond, EB Garamond and Noto Serif.</p>
-<p class="zh">Heidi Wang 製作，Claude (Anthropic) 協助 · 2026 年 12 月 30 日 · MIT 授權。使用 Johannes Weiner 加入 Linux 核心的壓力讀數。感謝 Muse 和 Gemini 協助製作 3D 漫畫。字型：Cormorant Garamond、EB Garamond、Noto Serif。</p></div></footer>
-<script>{
-const alt={en:{signs:'A nurse beside four cards: pulse, breathing, fluids and temperature',sneeze:'A line jumps over the limit and drops again. The nurse says: just a sneeze',fever:'The line stays over the limit and a bell rings. The nurse says: this is a fever',none:'A laptop with its sensor unplugged shows: no reading',bells:'Many small bells on the left, one large bell beside the nurse on the right'},
-zh:{signs:'護理師旁邊有四張卡片：脈搏、呼吸、水分、體溫',sneeze:'線條超過門檻後又降下來，護理師說：只是打噴嚏',fever:'線條一直超過門檻，鈴聲響起，護理師說：這是發燒',none:'感測器脫落的筆電顯示：沒有讀數',bells:'左邊很多鈴，右邊護理師旁只有一個大鈴'}};
-const set=l=>{document.body.dataset.l=l;document.documentElement.lang=l=='zh'?'zh-Hant':'en';for(const b of ['en','zh'])document.getElementById(b).setAttribute('aria-pressed',b==l);
-for(const v of document.querySelectorAll('video'))if(!v.classList.contains(l))v.pause();
-for(const i of document.querySelectorAll('[data-k]')){i.src=l+'-'+i.dataset.k+'.jpg';i.alt=alt[l][i.dataset.k]}try{localStorage.pcLang=l}catch{}};
+<img class="comic en" src="comic-en.png" width="1354" height="1444" alt="Six-panel comic: a nurse in a white cape jumpsuit looks after a computer. Her cape flutters for a short jump and turns red when a problem stays.">
+<img class="comic zh" src="comic-zh.png" width="2000" height="2530" alt="六格漫畫：穿白色披風連身褲的護理師照顧電腦。短暫跳動時先觀察，問題持續時披風變紅。">
+<div class="words"><section><h2><span class="en">What it can't do yet</span><span class="zh">目前的限制</span></h2>
+<p class="en">Waiting means a real alarm comes a little later. It has not been tested in real use, and the night with many bells is a made-up example.</p>
+<p class="zh">因為會先等，真正的警報會晚一點響。它還沒經過真實使用的測試，很多鈴的那個晚上是編出來的例子。</p></section>
+<section><h2><span class="en">Where it goes next</span><span class="zh">下一步</span></h2>
+<p class="en">I trained as a nurse, and I know what happens when alarms ring too often: people stop hearing them. Next I will run it on my own Linux machine. <a href="https://github.com/HW0006/pulse-check-showcase/discussions">Say hello.</a></p>
+<p class="zh">我是護理系畢業，知道警報太常響，大家就會聽不見。接下來我會在自己的 Linux 上執行它。<a href="https://github.com/HW0006/pulse-check-showcase/discussions">來打個招呼。</a></p></section></div>
+<footer><span class="en">Built by Heidi Wang · December 30, 2026 · MIT License. Thank you to Muse and Gemini for the 3D comic, Claude (Anthropic) for help building it, and Johannes Weiner for Linux's pressure readings.</span><span class="zh">Heidi Wang 製作 · 2026 年 12 月 30 日 · MIT 授權。感謝 Muse 和 Gemini 協助 3D 漫畫，Claude (Anthropic) 協助開發，以及 Johannes Weiner 的 Linux 壓力讀數。</span></footer>
+</main><script>{
+const set=l=>{document.body.dataset.l=l;document.documentElement.lang=l=='zh'?'zh-Hant':'en';for(const b of ['en','zh'])document.getElementById(b).setAttribute('aria-pressed',b==l);try{localStorage.pcLang=l}catch{}};
 for(const b of ['en','zh'])document.getElementById(b).onclick=()=>set(b);
 let s;try{s=localStorage.pcLang}catch{}set(s=='zh'||s=='en'?s:/^zh/.test(navigator.language)?'zh':'en');
 }</script></body></html>
