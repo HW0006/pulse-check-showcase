@@ -9,23 +9,26 @@ main{max-width:1100px;margin:auto;padding:36px 20px 64px}h1,h2,.sub{font-family:
 h1{font-size:clamp(46px,8vw,92px)}h2{font-size:32px;color:#7d2231}.sub{font-size:clamp(22px,3vw,32px);line-height:1.3;color:#7d2231;font-style:italic;margin:6px 0 28px}[lang=zh-Hant] .sub{font-style:normal}
 nav{display:flex;gap:24px;justify-content:flex-end}button{font:inherit;color:#5a504a;background:none;border:0;border-bottom:1px solid transparent;min-height:44px;padding:0;cursor:pointer}button[aria-pressed=true]{color:#24272c;border-color:#7d2231}
 video,img{display:block;width:100%;height:auto}.comic{margin-top:56px}.words{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px}.words p{margin:10px 0 0}a{color:#7d2231}footer{margin-top:56px;font-size:16px;color:#5a504a}
-:focus-visible{outline:2px solid #7d2231;outline-offset:3px}body[data-l=en] .zh,body[data-l=zh] .en{display:none}@media(max-width:700px){.words{grid-template-columns:1fr}main{padding-top:16px}}
+:focus-visible{outline:2px solid #7d2231;outline-offset:3px}body:not([data-l=en]) .en,body:not([data-l=zh]) .zh,body:not([data-l=es]) .es{display:none}@media(max-width:700px){.words{grid-template-columns:1fr}main{padding-top:16px}}
 </style></head><body data-l="en"><main>
-<nav aria-label="Language"><button id="en" aria-pressed="true">English</button><button id="zh" aria-pressed="false" lang="zh-Hant">中文</button></nav>
-<h1><span class="en">Pulse Check</span><span class="zh">把脈 Pulse Check</span></h1>
-<p class="sub"><span class="en">A small nurse for your Linux computer. Her cape is the alarm.</span><span class="zh">Linux 電腦的小護理師，披風就是她的警報。</span></p>
-<video controls playsinline preload="metadata" poster="film-3d.jpg" src="film-3d.mp4" width="1280" height="720" aria-label="One-minute 3D film about Pulse Check, with English captions"></video>
+<nav aria-label="Language"><button id="en" aria-pressed="true">English</button><button id="zh" aria-pressed="false" lang="zh-Hant">中文</button><button id="es" aria-pressed="false" lang="es">Español</button></nav>
+<h1><span class="en">Pulse Check</span><span class="es">Pulse Check</span><span class="zh">把脈 Pulse Check</span></h1>
+<p class="sub"><span class="en">A small nurse for your Linux computer. Her cape is the alarm.</span><span class="zh">Linux 電腦的小護理師，披風就是她的警報。</span><span class="es">Una pequeña enfermera para tu computadora Linux. Su capa es la alarma.</span></p>
+<video controls playsinline preload="metadata" poster="film-3d.jpg" width="1280" height="720" aria-label="One-minute 3D film about Pulse Check"><source src="film-3d.mp4" type="video/mp4"></video>
 <img class="comic en" src="comic-en.png" width="1354" height="1444" alt="Six-panel comic: a nurse in a white cape jumpsuit looks after a computer. Her cape flutters for a short jump and turns red when a problem stays.">
 <img class="comic zh" src="comic-zh.png" width="2000" height="2530" alt="六格漫畫：穿白色披風連身褲的護理師照顧電腦。短暫跳動時先觀察，問題持續時披風變紅。">
-<div class="words"><section><h2><span class="en">What it can't do yet</span><span class="zh">目前的限制</span></h2>
+<img class="comic es" src="comic-es.png" width="2000" height="2511" alt="Cómic de seis viñetas: una enfermera con un mono blanco con capa cuida una computadora. Observa cuando hay un salto corto, y su capa se vuelve roja cuando el problema sigue.">
+<div class="words"><section><h2><span class="en">What it can't do yet</span><span class="zh">目前的限制</span><span class="es">Lo que aún no puede hacer</span></h2>
 <p class="en">Waiting means a real alarm comes a little later. It has not been tested in real use, and the night with many bells is a made-up example.</p>
-<p class="zh">因為會先等，真正的警報會晚一點響。它還沒經過真實使用的測試，很多鈴的那個晚上是編出來的例子。</p></section>
-<section><h2><span class="en">Where it goes next</span><span class="zh">下一步</span></h2>
+<p class="zh">因為會先等，真正的警報會晚一點響。它還沒經過真實使用的測試，很多鈴的那個晚上是編出來的例子。</p>
+<p class="es">Como primero espera, una alarma real suena un poco más tarde. Todavía no se ha probado en uso real, y la noche con muchas campanas es un ejemplo inventado.</p></section>
+<section><h2><span class="en">Where it goes next</span><span class="zh">下一步</span><span class="es">El próximo paso</span></h2>
 <p class="en">I trained as a nurse, and I know what happens when alarms ring too often: people stop hearing them. Next I will run it on my own Linux machine. <a href="https://github.com/HW0006/pulse-check-showcase/discussions">Say hello.</a></p>
-<p class="zh">我是護理系畢業，知道警報太常響，大家就會聽不見。接下來我會在自己的 Linux 上執行它。<a href="https://github.com/HW0006/pulse-check-showcase/discussions">來打個招呼。</a></p></section></div>
-<footer><span class="en">Built by Heidi Wang · December 30, 2026 · MIT License. Thank you to Muse and Gemini for the 3D comic, Claude (Anthropic) for help building it, and Johannes Weiner for Linux's pressure readings.</span><span class="zh">Heidi Wang 製作 · 2026 年 12 月 30 日 · MIT 授權。感謝 Muse 和 Gemini 協助 3D 漫畫，Claude (Anthropic) 協助開發，以及 Johannes Weiner 的 Linux 壓力讀數。</span></footer>
+<p class="zh">我是護理系畢業，知道警報太常響，大家就會聽不見。接下來我會在自己的 Linux 上執行它。<a href="https://github.com/HW0006/pulse-check-showcase/discussions">來打個招呼。</a></p>
+<p class="es">Estudié enfermería y sé lo que pasa cuando las alarmas suenan demasiado: la gente deja de oírlas. Ahora voy a usarlo en mi propia computadora Linux. <a href="https://github.com/HW0006/pulse-check-showcase/discussions">Salúdame.</a></p></section></div>
+<footer><span class="en">Built by Heidi Wang · December 30, 2026 · MIT License. Thank you to Muse and Gemini for the 3D comic, Claude (Anthropic) for help building it, and Johannes Weiner for Linux's pressure readings.</span><span class="zh">Heidi Wang 製作 · 2026 年 12 月 30 日 · MIT 授權。感謝 Muse 和 Gemini 協助 3D 漫畫，Claude (Anthropic) 協助開發，以及 Johannes Weiner 的 Linux 壓力讀數。</span><span class="es">Creado por Heidi Wang · 30 de diciembre de 2026 · Licencia MIT. Gracias a Muse y Gemini por el cómic 3D, a Claude (Anthropic) por ayudar a crearlo y a Johannes Weiner por las lecturas de presión de Linux.</span></footer>
 </main><script>{
-const set=l=>{document.body.dataset.l=l;document.documentElement.lang=l=='zh'?'zh-Hant':'en';for(const b of ['en','zh'])document.getElementById(b).setAttribute('aria-pressed',b==l);try{localStorage.pcLang=l}catch{}};
-for(const b of ['en','zh'])document.getElementById(b).onclick=()=>set(b);
-let s;try{s=localStorage.pcLang}catch{}set(s=='zh'||s=='en'?s:/^zh/.test(navigator.language)?'zh':'en');
+const set=l=>{document.body.dataset.l=l;document.documentElement.lang=l=='zh'?'zh-Hant':l;for(const b of ['en','zh','es'])document.getElementById(b).setAttribute('aria-pressed',b==l);const v=document.querySelector('video'),f={en:'film-3d.mp4',zh:'film-3d-zh.mp4',es:'film-3d-es.mp4'}[l];if(v.getAttribute('src')!=f)v.src=f;v.setAttribute('aria-label',{en:'One-minute 3D film, English captions',zh:'一分鐘 3D 影片，中文字幕',es:'Video 3D de un minuto, con subtítulos en español'}[l]);try{localStorage.pcLang=l}catch{}};
+for(const b of ['en','zh','es'])document.getElementById(b).onclick=()=>set(b);
+let s;try{s=localStorage.pcLang}catch{}const n=navigator.language.slice(0,2);set(['en','zh','es'].includes(s)?s:n=='zh'||n=='es'?n:'en');
 }</script></body></html>

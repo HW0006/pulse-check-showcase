@@ -2,7 +2,7 @@
 
 A small nurse for your Linux computer. Her cape is the alarm.
 
-By Heidi Wang · December 30, 2026 · MIT License · [繁體中文](README.zh-TW.md)
+By Heidi Wang · December 30, 2026 · MIT License · [繁體中文](README.zh-TW.md) · [Español](README.es.md)
 
 [![Watch the 3D film: the nurse raises her hand and her cape turns red](film-3d.jpg)](https://hw0006.github.io/pulse-check-showcase/)
 

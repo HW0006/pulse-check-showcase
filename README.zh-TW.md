@@ -2,7 +2,7 @@
 
 Linux 電腦的小護理師，披風就是她的警報。
 
-作者 Heidi Wang · 2026 年 12 月 30 日 · MIT 授權 · [English](README.md)
+作者 Heidi Wang · 2026 年 12 月 30 日 · MIT 授權 · [English](README.md) · [Español](README.es.md)
 
 [![看 3D 影片：護理師舉手，披風變成紅色](film-3d.jpg)](https://hw0006.github.io/pulse-check-showcase/)
 
